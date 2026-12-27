@@ -6,7 +6,7 @@ AI VORA is designed to help businesses turn their brand identity into useful mar
 
 ## Live website
 
-https://ai-vora-marketing.github.io/AI-VORA-MARKETING.github.io/
+https://ai-vora-marketing.github.io/
 
 ## Repository contents
 
